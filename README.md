@@ -9,6 +9,10 @@ End-to-end UI tests for a live web page using Playwright + JavaScript.
 - GitHub link exists
 - Responsive behavior (mobile viewport)
 
+## 🌐 Target
+Tests run against:
+https://goxi-bit.github.io/freecodecamp-certification-projects/
+
 ## 🛠 Tech Stack
 - JavaScript
 - Playwright
@@ -17,6 +21,4 @@ End-to-end UI tests for a live web page using Playwright + JavaScript.
 ## ▶️ Run locally
 npm install
 npm test
-
-## 📊 Report
 npm run report
