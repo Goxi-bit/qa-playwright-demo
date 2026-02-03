@@ -19,6 +19,7 @@ https://goxi-bit.github.io/freecodecamp-certification-projects/
 - Node.js
 
 ## ▶️ Run locally
+```bash
 npm install
 npm test
 npm run report
